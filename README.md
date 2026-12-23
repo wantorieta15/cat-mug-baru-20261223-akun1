@@ -1,8 +1,8 @@
 # The Cat Clearly Did Not Knock Over That Mug 🐱☕
 
-[![make.fun](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d.svg)](https://make.fun/bounties/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
-[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/rank/wantorieta15/cat-mug-baru-20261223-akun1.svg)](https://make.fun/bounties/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
-[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/reward/wantorieta15/cat-mug-baru-20261223-akun1.svg)](https://make.fun/bounties/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
+[![make.fun · u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
+[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/wantorieta15/cat-mug-baru-20261223-akun1/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
+[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/wantorieta15/cat-mug-baru-20261223-akun1/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
 
 A chubby orange tabby sits bolt upright on a wooden kitchen table, front
 paws placed neatly together, staring into the camera with enormous round
