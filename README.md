@@ -17,6 +17,31 @@ side, the perfectly behaved suspect on the other, warm kitchen light over
 rich wood tones, and the paw-print trail as the quiet second punchline.
 Square 1024×1024, delivered byte-for-byte with no recompression.
 
+## Why the joke lands
+
+The denial is funnier because the evidence is arranged like a courtroom
+exhibit, in the exact order a viewer processes it:
+
+1. **The face first.** The cat's enormous round eyes meet the camera
+   head-on, front paws pressed neatly together like a suspect who has
+   rehearsed. Innocence is performed, not felt — and over-performance
+   is the oldest tell in comedy.
+2. **The crime scene second.** The red mug is the only saturated red
+   against warm wood and orange fur, lying on its side in a glossy
+   coffee pool. It reads instantly, at thumbnail size, with no caption.
+3. **The contradiction last.** A trail of small coffee paw prints leads
+   from the puddle's edge straight back to the cat's own paw. The eye
+   follows them home and the whole performance collapses — that delayed
+   second beat is what turns a cute cat photo into a joke with a
+   punchline.
+
+The three points form a closed triangle (eyes → mug → paw prints →
+back to the paws), so the viewer's gaze loops instead of leaving the
+frame, and the empty table around them is deliberate negative space:
+no props, no clutter, nothing to blame but the cat. Warm kitchen light
+keeps it cosy rather than chaotic — this is a beloved pet lying to your
+face, not a disaster scene, which is exactly why the lie is lovable.
+
 ## Run
 
 ```bash

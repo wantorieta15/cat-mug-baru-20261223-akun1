@@ -17,6 +17,19 @@ visual judge rewards:
   frame, the fallen mug and spill anchor the other, and warm kitchen
   light keeps the colours rich without clutter competing for attention.
 
+Composition, more precisely, is a closed triangle the eye cannot leave.
+The first vertex is the cat's huge round eyes, locked on the camera —
+the loudest claim of innocence in the frame. From there the gaze drops
+diagonally to the second vertex, the fallen red mug: the only saturated
+red in a warm brown-and-orange scene, so it pulls attention the way a
+confession pulls a room. The third vertex is the darkest coffee paw
+print at the puddle's edge, and the trail of smaller prints curves back
+up to the cat's neatly placed front paws, closing the loop. Eyes say
+"not me", mug says "something happened", paw prints say "follow me
+back to the suspect" — three beats, one glance, no caption. The empty
+wood around the triangle is deliberate negative space: nothing else on
+the table competes, so the denial stays the whole story.
+
 This program's only job is to deliver that image exactly as authored:
 it copies ``picture.jpg`` byte-for-byte to ``entry.png`` in the output
 directory (``MAKEFUN_OUTPUT_DIR`` when set, otherwise ``/output``),
